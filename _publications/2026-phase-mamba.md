@@ -33,7 +33,7 @@ summary: >-
 
 paper_url: "https://papers.miccai.org/miccai-2026/paper/1619_paper.pdf" 
 code_url: ""
-project_url: "https://parapet-research.github.io/PhaseMamba/"
+project_url: "https://parapet-research.github.io/PhaseMamba-Web/"
 
 bibtex: |
   @inproceedings{mohamed2026phasemamba,
