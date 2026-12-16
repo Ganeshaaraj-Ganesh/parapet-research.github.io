@@ -16,12 +16,7 @@ authors:
   - name: "Clinton Fookes"
 
 summary: >-
-  Endoscopic images are hard to classify because different diseases often look
-  alike, while a single disease can look very different from image to image. We
-  propose a hybrid quantum-classical gated graph network that links visually
-  similar disease classes in a graph, enriches every class with a compact
-  quantum circuit, and classifies against learned Gaussian prototypes. It sets
-  a new state of the art on GastroVision, GastroEndoNet and Kvasir-Capsule.
+  Different endoscopic diseases often look alike, while one disease can vary widely across images. We link similar classes in a graph, enrich each class with a quantum circuit, and classify against learned Gaussian prototypes. 
 
 paper_url: "https://parapet-research.github.io/Quantum_endoscopy-web/assets/paper.pdf"
 code_url: ""
