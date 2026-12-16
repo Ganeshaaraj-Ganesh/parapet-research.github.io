@@ -1,16 +1,10 @@
 ---
-# One paper on the Publications page. Every field is explained in README.md,
-# under "Adding a publication".
-
 title: "Generalizable Endoscopic Image Classification via Prototype Guided Hybrid Quantum-Classical Gated Graph Neural Networks"
 
-# Sorts the list, newest first. TODO: set to the publication or workshop date.
-date: 2026-09-01
+date: 2026-09-03
 
 venue: "ECCV BISCUIT"
 year: 2026
-
-# Square looping video shown to the left of the entry.
 image: "2026-quantum-endoscopy.mp4"
 
 authors:
